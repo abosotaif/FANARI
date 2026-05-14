@@ -1,0 +1,591 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vision Techno — Laptops, Phones, Tablets & More</title>
+  <link rel="stylesheet" href="styles.css"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- TOP BAR -->
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span><i class="fas fa-phone"></i> +964 750 000 0000</span>
+        <span><i class="fas fa-envelope"></i> info@vision-techno.com</span>
+      </div>
+      <div class="topbar-right">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <span class="lang-switch"><a href="#" class="active">EN</a> / <a href="#">AR</a></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" id="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">
+        <span class="logo-vision">VISION</span>
+        <span class="logo-techno">TECHNO</span>
+      </a>
+      <div class="search-bar">
+        <input type="text" placeholder="Search for laptops, phones, tablets..." />
+        <button><i class="fas fa-search"></i></button>
+      </div>
+      <div class="header-icons">
+        <a href="#" class="icon-btn" title="Wishlist"><i class="fas fa-heart"></i></a>
+        <a href="#" class="icon-btn cart-btn" title="Cart" id="cartToggle">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="badge" id="cartBadge">0</span>
+        </a>
+        <a href="#" class="icon-btn" title="Account"><i class="fas fa-user"></i></a>
+      </div>
+      <button class="hamburger" id="hamburger"><i class="fas fa-bars"></i></button>
+    </div>
+    <!-- MAIN NAV -->
+    <nav class="navbar" id="navbar">
+      <div class="container nav-inner">
+        <ul class="nav-links">
+          <li><a href="#" class="active">Home</a></li>
+          <li class="has-dropdown">
+            <a href="#">Products <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown">
+              <li><a href="#">Laptops</a></li>
+              <li><a href="#">Smartphones</a></li>
+              <li><a href="#">Tablets</a></li>
+              <li><a href="#">Accessories</a></li>
+              <li><a href="#">Gaming</a></li>
+              <li><a href="#">Smart Watches</a></li>
+            </ul>
+          </li>
+          <li><a href="#">Brands</a></li>
+          <li><a href="#offers">Offers</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Shopping Cart</h3>
+      <button id="closeCart"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-body" id="cartBody">
+      <div class="cart-empty"><i class="fas fa-shopping-cart"></i><p>Your cart is empty</p></div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">Total: <strong id="cartTotal">$0.00</strong></div>
+      <a href="#" class="btn btn-primary btn-block">Checkout</a>
+    </div>
+  </div>
+
+  <!-- HERO SLIDER -->
+  <section class="hero-slider" id="heroSlider">
+    <div class="slides-wrapper" id="slidesWrapper">
+      <div class="slide slide-1">
+        <div class="slide-content">
+          <span class="slide-tag">New Arrival 2025</span>
+          <h1>Latest Laptops<br/>Built for Performance</h1>
+          <p>Explore top brands: Dell, HP, Apple, Lenovo & more</p>
+          <a href="#" class="btn btn-primary">Shop Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="slide-image">
+          <div class="hero-device laptop-icon">
+            <svg viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg">
+              <rect x="10" y="10" width="180" height="115" rx="8" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+              <rect x="20" y="20" width="160" height="95" rx="4" fill="rgba(255,255,255,0.08)"/>
+              <rect x="0" y="125" width="200" height="12" rx="3" fill="rgba(255,255,255,0.2)"/>
+              <rect x="75" y="125" width="50" height="4" rx="2" fill="rgba(255,255,255,0.3)"/>
+              <text x="100" y="75" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-size="14" font-family="Arial">💻</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div class="slide slide-2">
+        <div class="slide-content">
+          <span class="slide-tag">Hot Deal</span>
+          <h1>New Smartphones<br/>Collection 2025</h1>
+          <p>iPhone 15 Pro, Samsung S24 Ultra, and more</p>
+          <a href="#" class="btn btn-secondary">Explore Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+        <div class="slide-image">
+          <div class="hero-device phone-icon">
+            <svg viewBox="0 0 100 170" xmlns="http://www.w3.org/2000/svg">
+              <rect x="5" y="5" width="90" height="160" rx="15" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+              <rect x="12" y="20" width="76" height="125" rx="4" fill="rgba(255,255,255,0.08)"/>
+              <circle cx="50" cy="155" r="6" fill="rgba(255,255,255,0.3)"/>
+              <text x="50" y="90" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-size="28" font-family="Arial">📱</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+      <div class="slide slide-3">
+        <div class="slide-content">
+          <span class="slide-tag">Up to 40% OFF</span>
+          <h1>Tablets &amp;<br/>Accessories Sale</h1>
+          <p>iPad Pro, Samsung Tab, Smart Watches &amp; Accessories</p>
+          <a href="#" class="btn btn-accent">Shop Sale <i class="fas fa-tag"></i></a>
+        </div>
+        <div class="slide-image">
+          <div class="hero-device tablet-icon">
+            <svg viewBox="0 0 140 180" xmlns="http://www.w3.org/2000/svg">
+              <rect x="5" y="5" width="130" height="170" rx="12" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.4)" stroke-width="2"/>
+              <rect x="14" y="18" width="112" height="140" rx="4" fill="rgba(255,255,255,0.08)"/>
+              <circle cx="70" cy="170" r="5" fill="rgba(255,255,255,0.3)"/>
+              <text x="70" y="100" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-size="36" font-family="Arial">⌨️</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+    <button class="slider-btn prev-btn" id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+    <button class="slider-btn next-btn" id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+    <div class="slider-dots" id="sliderDots">
+      <span class="dot active" data-index="0"></span>
+      <span class="dot" data-index="1"></span>
+      <span class="dot" data-index="2"></span>
+    </div>
+  </section>
+
+  <!-- CATEGORY ICONS -->
+  <section class="categories">
+    <div class="container">
+      <div class="category-grid">
+        <a href="#" class="category-item">
+          <div class="cat-icon"><i class="fas fa-laptop"></i></div>
+          <span>Laptops</span>
+        </a>
+        <a href="#" class="category-item">
+          <div class="cat-icon"><i class="fas fa-mobile-alt"></i></div>
+          <span>Smartphones</span>
+        </a>
+        <a href="#" class="category-item">
+          <div class="cat-icon"><i class="fas fa-tablet-alt"></i></div>
+          <span>Tablets</span>
+        </a>
+        <a href="#" class="category-item">
+          <div class="cat-icon"><i class="fas fa-headphones"></i></div>
+          <span>Accessories</span>
+        </a>
+        <a href="#" class="category-item">
+          <div class="cat-icon"><i class="fas fa-gamepad"></i></div>
+          <span>Gaming</span>
+        </a>
+        <a href="#" class="category-item">
+          <div class="cat-icon"><i class="fas fa-clock"></i></div>
+          <span>Smart Watches</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <section class="products-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="product-tabs">
+          <button class="tab-btn active" data-tab="all">All</button>
+          <button class="tab-btn" data-tab="laptop">Laptops</button>
+          <button class="tab-btn" data-tab="phone">Phones</button>
+          <button class="tab-btn" data-tab="tablet">Tablets</button>
+        </div>
+      </div>
+      <div class="products-grid" id="featuredGrid">
+
+        <div class="product-card" data-category="laptop">
+          <div class="product-badge badge-new">New</div>
+          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+          <div class="product-img laptop-bg">
+            <i class="fas fa-laptop"></i>
+          </div>
+          <div class="product-info">
+            <span class="brand">Dell</span>
+            <h3>Dell Inspiron 15</h3>
+            <div class="stars">★★★★☆</div>
+            <div class="price-row">
+              <span class="price">$649</span>
+              <span class="old-price">$799</span>
+            </div>
+            <button class="btn btn-cart" data-name="Dell Inspiron 15" data-price="649"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="laptop">
+          <div class="product-badge badge-hot">Hot</div>
+          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+          <div class="product-img apple-bg">
+            <i class="fab fa-apple"></i>
+          </div>
+          <div class="product-info">
+            <span class="brand">Apple</span>
+            <h3>MacBook Air M2</h3>
+            <div class="stars">★★★★★</div>
+            <div class="price-row">
+              <span class="price">$1,099</span>
+              <span class="old-price">$1,299</span>
+            </div>
+            <button class="btn btn-cart" data-name="MacBook Air M2" data-price="1099"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="phone">
+          <div class="product-badge badge-new">New</div>
+          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+          <div class="product-img apple-bg">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <div class="product-info">
+            <span class="brand">Apple</span>
+            <h3>iPhone 15 Pro</h3>
+            <div class="stars">★★★★★</div>
+            <div class="price-row">
+              <span class="price">$999</span>
+              <span class="old-price">$1,099</span>
+            </div>
+            <button class="btn btn-cart" data-name="iPhone 15 Pro" data-price="999"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="phone">
+          <div class="product-badge badge-sale">Sale</div>
+          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+          <div class="product-img samsung-bg">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <div class="product-info">
+            <span class="brand">Samsung</span>
+            <h3>Galaxy S24 Ultra</h3>
+            <div class="stars">★★★★★</div>
+            <div class="price-row">
+              <span class="price">$1,199</span>
+              <span class="old-price">$1,399</span>
+            </div>
+            <button class="btn btn-cart" data-name="Galaxy S24 Ultra" data-price="1199"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="tablet">
+          <div class="product-badge badge-hot">Hot</div>
+          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+          <div class="product-img apple-bg">
+            <i class="fas fa-tablet-alt"></i>
+          </div>
+          <div class="product-info">
+            <span class="brand">Apple</span>
+            <h3>iPad Pro 12.9"</h3>
+            <div class="stars">★★★★★</div>
+            <div class="price-row">
+              <span class="price">$1,099</span>
+              <span class="old-price">$1,299</span>
+            </div>
+            <button class="btn btn-cart" data-name="iPad Pro 12.9" data-price="1099"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="tablet">
+          <div class="product-badge badge-new">New</div>
+          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+          <div class="product-img lenovo-bg">
+            <i class="fas fa-tablet-alt"></i>
+          </div>
+          <div class="product-info">
+            <span class="brand">Lenovo</span>
+            <h3>Tab P12 Pro</h3>
+            <div class="stars">★★★★☆</div>
+            <div class="price-row">
+              <span class="price">$599</span>
+              <span class="old-price">$699</span>
+            </div>
+            <button class="btn btn-cart" data-name="Lenovo Tab P12 Pro" data-price="599"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="laptop">
+          <div class="product-badge badge-sale">Sale</div>
+          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+          <div class="product-img hp-bg">
+            <i class="fas fa-laptop"></i>
+          </div>
+          <div class="product-info">
+            <span class="brand">HP</span>
+            <h3>HP Spectre x360</h3>
+            <div class="stars">★★★★☆</div>
+            <div class="price-row">
+              <span class="price">$1,249</span>
+              <span class="old-price">$1,499</span>
+            </div>
+            <button class="btn btn-cart" data-name="HP Spectre x360" data-price="1249"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card" data-category="phone">
+          <div class="product-badge badge-new">New</div>
+          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+          <div class="product-img samsung-bg">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <div class="product-info">
+            <span class="brand">Samsung</span>
+            <h3>Galaxy Z Fold 5</h3>
+            <div class="stars">★★★★☆</div>
+            <div class="price-row">
+              <span class="price">$1,799</span>
+              <span class="old-price">$1,999</span>
+            </div>
+            <button class="btn btn-cart" data-name="Galaxy Z Fold 5" data-price="1799"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- BRANDS SECTION -->
+  <section class="brands-section">
+    <div class="container">
+      <h2 class="section-title text-center">Our Brands</h2>
+      <div class="brands-row">
+        <div class="brand-logo"><span>Apple</span></div>
+        <div class="brand-logo"><span>Samsung</span></div>
+        <div class="brand-logo"><span>Dell</span></div>
+        <div class="brand-logo"><span>HP</span></div>
+        <div class="brand-logo"><span>Lenovo</span></div>
+        <div class="brand-logo"><span>Sony</span></div>
+        <div class="brand-logo"><span>Asus</span></div>
+        <div class="brand-logo"><span>Microsoft</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLASH SALE BANNER -->
+  <section class="flash-sale" id="offers">
+    <div class="container">
+      <div class="flash-inner">
+        <div class="flash-text">
+          <h2><i class="fas fa-bolt"></i> Flash Sale</h2>
+          <p>Up to <strong>50% OFF</strong> on selected items — Limited time only!</p>
+          <a href="#" class="btn btn-white">Shop the Sale</a>
+        </div>
+        <div class="countdown">
+          <div class="time-box">
+            <span id="hours">00</span>
+            <label>Hours</label>
+          </div>
+          <div class="colon">:</div>
+          <div class="time-box">
+            <span id="minutes">00</span>
+            <label>Minutes</label>
+          </div>
+          <div class="colon">:</div>
+          <div class="time-box">
+            <span id="seconds">00</span>
+            <label>Seconds</label>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEW ARRIVALS -->
+  <section class="products-section new-arrivals">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">New Arrivals</h2>
+        <a href="#" class="view-all">View All <i class="fas fa-arrow-right"></i></a>
+      </div>
+      <div class="products-grid">
+
+        <div class="product-card">
+          <div class="product-badge badge-new">New</div>
+          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+          <div class="product-img sony-bg">
+            <i class="fas fa-headphones"></i>
+          </div>
+          <div class="product-info">
+            <span class="brand">Sony</span>
+            <h3>WH-1000XM5</h3>
+            <div class="stars">★★★★★</div>
+            <div class="price-row">
+              <span class="price">$349</span>
+              <span class="old-price">$399</span>
+            </div>
+            <button class="btn btn-cart" data-name="Sony WH-1000XM5" data-price="349"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-badge badge-new">New</div>
+          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+          <div class="product-img apple-bg">
+            <i class="fas fa-clock"></i>
+          </div>
+          <div class="product-info">
+            <span class="brand">Apple</span>
+            <h3>Apple Watch Series 9</h3>
+            <div class="stars">★★★★★</div>
+            <div class="price-row">
+              <span class="price">$399</span>
+              <span class="old-price">$449</span>
+            </div>
+            <button class="btn btn-cart" data-name="Apple Watch Series 9" data-price="399"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-badge badge-new">New</div>
+          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+          <div class="product-img asus-bg">
+            <i class="fas fa-laptop"></i>
+          </div>
+          <div class="product-info">
+            <span class="brand">Asus</span>
+            <h3>ROG Zephyrus G14</h3>
+            <div class="stars">★★★★★</div>
+            <div class="price-row">
+              <span class="price">$1,449</span>
+              <span class="old-price">$1,699</span>
+            </div>
+            <button class="btn btn-cart" data-name="Asus ROG Zephyrus G14" data-price="1449"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+
+        <div class="product-card">
+          <div class="product-badge badge-new">New</div>
+          <button class="wishlist-btn"><i class="far fa-heart"></i></button>
+          <div class="product-img ms-bg">
+            <i class="fas fa-tablet-alt"></i>
+          </div>
+          <div class="product-info">
+            <span class="brand">Microsoft</span>
+            <h3>Surface Pro 10</h3>
+            <div class="stars">★★★★☆</div>
+            <div class="price-row">
+              <span class="price">$1,299</span>
+              <span class="old-price">$1,499</span>
+            </div>
+            <button class="btn btn-cart" data-name="Microsoft Surface Pro 10" data-price="1299"><i class="fas fa-cart-plus"></i> Add to Cart</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="why-us">
+    <div class="container">
+      <h2 class="section-title text-center">Why Choose Us</h2>
+      <div class="features-grid">
+        <div class="feature-box">
+          <div class="feature-icon"><i class="fas fa-shipping-fast"></i></div>
+          <h3>Free Shipping</h3>
+          <p>Free delivery on all orders over $100 across Iraq and region.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+          <h3>2-Year Warranty</h3>
+          <p>All products come with a full 2-year manufacturer warranty.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon"><i class="fas fa-headset"></i></div>
+          <h3>24/7 Support</h3>
+          <p>Our expert support team is available around the clock.</p>
+        </div>
+        <div class="feature-box">
+          <div class="feature-icon"><i class="fas fa-undo-alt"></i></div>
+          <h3>Easy Returns</h3>
+          <p>Hassle-free 30-day return policy on all eligible products.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter-inner">
+        <div class="newsletter-text">
+          <h2>Subscribe to Our Newsletter</h2>
+          <p>Get the latest deals, offers and tech news straight to your inbox.</p>
+        </div>
+        <div class="newsletter-form">
+          <input type="email" placeholder="Enter your email address..."/>
+          <button class="btn btn-primary">Subscribe</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo">
+          <span class="logo-vision">VISION</span><span class="logo-techno">TECHNO</span>
+        </div>
+        <p>Your trusted technology partner. We offer the latest gadgets, laptops, smartphones, and accessories at competitive prices.</p>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">Brands</a></li>
+          <li><a href="#">Offers &amp; Deals</a></li>
+          <li><a href="#">About Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Customer Service</h4>
+        <ul>
+          <li><a href="#">My Account</a></li>
+          <li><a href="#">Order Tracking</a></li>
+          <li><a href="#">Wishlist</a></li>
+          <li><a href="#">Returns &amp; Refunds</a></li>
+          <li><a href="#">FAQ</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Info</h4>
+        <ul class="contact-list">
+          <li><i class="fas fa-map-marker-alt"></i> Baghdad, Iraq</li>
+          <li><i class="fas fa-phone"></i> +964 750 000 0000</li>
+          <li><i class="fas fa-envelope"></i> info@vision-techno.com</li>
+          <li><i class="fas fa-clock"></i> Sat–Thu: 9AM – 8PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2025 Vision Techno. All Rights Reserved.</p>
+        <div class="payment-icons">
+          <span class="pay-icon">VISA</span>
+          <span class="pay-icon">MC</span>
+          <span class="pay-icon">PayPal</span>
+          <span class="pay-icon">COD</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop"><i class="fas fa-chevron-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
